@@ -25,7 +25,7 @@ Local has no built-in way to search sites. If you keep dozens of them in groups,
 
    ```
    cd ~/Library/Application\ Support/Local/addons
-   git clone https://github.com/<your-user>/local-site-search.git
+   git clone https://github.com/nixory/local-site-search.git
    ```
 
 2. Enable the add-on. Open Local, go to **Add-ons** and enable **Site Search**.
@@ -49,7 +49,7 @@ Local has no built-in way to search sites. If you keep dozens of them in groups,
 If you prefer to keep the source elsewhere, clone it anywhere and symlink the folder into the add-ons directory:
 
 ```
-git clone https://github.com/<your-user>/local-site-search.git ~/code/local-site-search
+git clone https://github.com/nixory/local-site-search.git ~/code/local-site-search
 ln -s ~/code/local-site-search ~/Library/Application\ Support/Local/addons/local-site-search
 ```
 
