@@ -1,0 +1,16 @@
+{
+  "name": "local-site-search",
+  "productName": "Site Search",
+  "version": "1.0.0",
+  "author": "nikita",
+  "keywords": ["local-addon", "search", "sites"],
+  "bgColor": "#51bb7b",
+  "slug": "local-site-search",
+  "description": "Search field in the sites list. Press Cmd/Ctrl+K to focus, Esc to clear.",
+  "renderer": "lib/renderer.js",
+  "main": "lib/main.js",
+  "license": "MIT",
+  "engines": {
+    "local-by-flywheel": ">=5.0.0"
+  }
+}
