@@ -4,6 +4,8 @@ A [Local](https://localwp.com/) add-on that adds a search field to the sites lis
 
 Local has no built-in way to search sites. If you keep dozens of them in groups, this fixes that.
 
+![Site Search in the Local sites list](docs/screenshot.png)
+
 ## Features
 
 * Search field right under the **Local sites** header, styled to match Local's UI
